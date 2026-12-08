@@ -1,0 +1,182 @@
+{
+ "updated": "2026-12-08T15:07:55+00:00",
+ "summary": {
+  "calls": 7,
+  "resolved": 0,
+  "open": 7,
+  "need": 30,
+  "error_arcis": null,
+  "error_market": null,
+  "pnl": 0,
+  "bank_start": 10000,
+  "bank_free": 9467,
+  "at_risk": 533,
+  "kelly": 0.25,
+  "layers": {
+   "major": {
+    "resolved": 0,
+    "open": 2,
+    "error_arcis": null,
+    "error_market": null
+   },
+   "thin": {
+    "resolved": 0,
+    "open": 4,
+    "error_arcis": null,
+    "error_market": null
+   }
+  }
+ },
+ "calls": [
+  {
+   "made": "2026-12-06T20:01:36+00:00",
+   "kind": "investigation",
+   "question": "Will NVIDIA resume China AI chip shipments by March 31, 2027?",
+   "url": "https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by",
+   "deadline": "2027-04-01T03:59:00Z",
+   "market_mid": 0.135,
+   "snapshot_at": "2026-12-06T19:47:20+00:00",
+   "our_p": 0.09,
+   "decision": "pass",
+   "n": 1,
+   "venue": "polymarket",
+   "layer": "—"
+  },
+  {
+   "made": "2026-12-07T15:51:44+00:00",
+   "kind": "investigation",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "Will NVIDIA resume China AI chip shipments by March 31, 2027?",
+   "url": "https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by",
+   "deadline": "2027-04-01T03:59:00Z",
+   "market_mid": 0.135,
+   "snapshot_at": "2026-12-06T19:47:20+00:00",
+   "our_p": 0.09,
+   "side": "No",
+   "decision": "lean",
+   "stake": 100,
+   "n": 2,
+   "blind": {
+    "p": 0.18,
+    "before_seeing_price": false,
+    "at": "2026-12-07T15:51:44+00:00"
+   }
+  },
+  {
+   "made": "2026-12-08T10:21:11+00:00",
+   "kind": "short call",
+   "layer": "major",
+   "venue": "polymarket",
+   "question": "Israel x Iran ceasefire continues through December 31?",
+   "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+   "deadline": "2026-12-31T20:29:00Z",
+   "market_mid": 0.835,
+   "snapshot_at": "2026-12-08T10:07:55+00:00",
+   "our_p": 0.85,
+   "side": "Yes",
+   "decision": "lean",
+   "stake": 50,
+   "entry": 0.84,
+   "unread": "The market prices more risk for Dec 25-31 than for all of early December, yet Trump says Iran decisions wait for the new year and a new Israeli government.",
+   "n": 3,
+   "blind": {
+    "p": 0.85,
+    "before_seeing_price": true,
+    "at": "2026-12-08T10:07:10+00:00"
+   }
+  },
+  {
+   "made": "2026-12-08T10:21:11+00:00",
+   "kind": "short call",
+   "layer": "major",
+   "venue": "polymarket",
+   "question": "US strike on Cuba by December 31?",
+   "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.0435,
+   "snapshot_at": "2026-12-08T10:07:57+00:00",
+   "our_p": 0.05,
+   "side": "Yes",
+   "decision": "lean",
+   "stake": 49,
+   "entry": 0.049,
+   "unread": "The Army asked in September for support units ready as soon as late December, and the rules count a CIA drone strike, not just an invasion.",
+   "n": 4,
+   "blind": {
+    "p": 0.05,
+    "before_seeing_price": true,
+    "at": "2026-12-08T10:07:10+00:00"
+   }
+  },
+  {
+   "made": "2026-12-08T10:21:11+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "Will Iran withdraw from the NPT before 2027?",
+   "url": "https://polymarket.com/event/will-iran-withdraw-from-the-npt-before-2027",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.0415,
+   "snapshot_at": "2026-12-08T10:07:23+00:00",
+   "our_p": 0.03,
+   "side": "No",
+   "decision": "lean",
+   "stake": 145,
+   "entry": 0.962,
+   "unread": "Bills and speeches don't count, only a written Article X notice to the UN does, and Iran has not sent one through ten months of war.",
+   "n": 5,
+   "blind": {
+    "p": 0.03,
+    "before_seeing_price": true,
+    "at": "2026-12-08T10:07:10+00:00"
+   }
+  },
+  {
+   "made": "2026-12-08T10:21:11+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "China x Philippines military clash before 2027?",
+   "url": "https://polymarket.com/event/china-x-philippines-military-clash-before-2027-20260723214807932",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.0485,
+   "snapshot_at": "2026-12-08T10:07:26+00:00",
+   "our_p": 0.04,
+   "side": "No",
+   "decision": "lean",
+   "stake": 141,
+   "entry": 0.953,
+   "unread": "Water cannon on Philippine Coast Guard ships can't trigger Yes, because the rules count China's coast guard as military but not Manila's.",
+   "n": 6,
+   "blind": {
+    "p": 0.05,
+    "before_seeing_price": true,
+    "at": "2026-12-08T10:07:10+00:00"
+   }
+  },
+  {
+   "made": "2026-12-08T10:21:11+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "kalshi",
+   "question": "Will Jensen Huang meet Trump in person before Jan 1, 2027?",
+   "url": "https://kalshi.com/markets/kxtrumphuangmeet",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.185,
+   "snapshot_at": "2026-12-08T10:07:36+00:00",
+   "our_p": 0.17,
+   "side": "No",
+   "decision": "lean",
+   "stake": 48,
+   "entry": 0.84,
+   "unread": "All their 2026 meetings came at big scheduled events, and none is on the calendar before Jan 1 while Congress keeps investigating Huang's circle.",
+   "n": 7,
+   "blind": {
+    "p": 0.25,
+    "before_seeing_price": true,
+    "at": "2026-12-08T10:07:10+00:00"
+   }
+  }
+ ]
+}

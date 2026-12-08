@@ -1,0 +1,172 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arcis — Open Scorecard</title>
+<meta name="description" content="Every Arcis forecast against Polymarket and Kalshi prices. Losses stay on the page.">
+<meta property="og:title" content="Arcis — Open Scorecard">
+<meta property="og:description" content="0 of 30 resolved · waiting for the first outcome">
+<meta property="og:image" content="https://arcis-record.github.io/arcis-record/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Bodoni;src:url(fonts/BodoniModa.ttf);font-weight:400 900}
+@font-face{font-family:Courier;src:url(fonts/CourierPrime-Regular.ttf)}
+:root{--g:#0e0d0c;--ink:#ece6da;--m:#8f887d;--line:#3a3631;--red:#d9574f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--g);color:var(--ink);font:18px/1.5 Bodoni,Georgia,serif}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+main{max-width:1240px;margin:0 auto;padding:40px 28px 80px}
+a{color:inherit;text-decoration-color:var(--line);text-underline-offset:3px} a:hover{text-decoration-color:var(--red)}
+.k,.k2,.tag,th,.stamp,.mast{font-family:Courier,monospace;letter-spacing:.14em;text-transform:uppercase}
+.mast{display:flex;justify-content:space-between;font-size:13px;color:var(--m);border-bottom:3px solid var(--ink);padding-bottom:10px}
+h1{font-weight:400;font-size:clamp(44px,7vw,92px);line-height:.98;margin:28px 0 8px;letter-spacing:-.01em}
+.lede{font-style:italic;font-size:22px;color:var(--m);margin:0 0 34px}
+.m{color:var(--m)} .red{color:var(--red)}
+.num{font-variant-numeric:tabular-nums;font-optical-sizing:none;font-variation-settings:'opsz' 11;white-space:nowrap}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip>div{padding:22px 22px 22px 0} .strip>div+div{padding-left:22px;border-left:1px solid var(--line)}
+.k{font-size:12px;color:var(--m)} .k2{font-size:11px;color:var(--m);margin-top:6px}
+.v{font-size:52px;line-height:1.05;font-optical-sizing:none;font-variation-settings:'opsz' 11;font-weight:500}
+.v .m{font-size:18px;font-weight:400}
+.bar{height:4px;background:var(--line);margin-top:10px} .bar i{display:block;height:100%;background:var(--red)}
+.layers{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:26px 0 40px}
+.layers .v{font-size:34px}
+h2{font-weight:400;font-size:38px;margin:46px 0 12px;border-top:3px solid var(--ink);padding-top:14px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:1080px;font-size:16px}
+th{font-size:11px;color:var(--m);text-align:left;font-weight:400;padding:8px 10px;border-bottom:1px solid var(--ink);vertical-align:bottom}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{color:var(--m);font-family:Courier,monospace} td.d{white-space:nowrap;color:var(--m);font-size:15px}
+td.q{min-width:300px} .tag{font-size:11px;color:var(--m);margin-top:4px} .missed{font-style:italic;color:var(--m);font-size:15px;margin-top:4px}
+.stamp{display:inline-block;font-size:11px;border:1px solid var(--m);color:var(--m);padding:1px 6px;transform:rotate(-2deg)}
+.rules{columns:2 340px;column-gap:40px;color:var(--ink)} .rules p{margin:0 0 14px;break-inside:avoid}
+.rules b{font-weight:500}
+@media (max-width:760px){
+ main{padding:24px 18px 60px} .mast{font-size:11px}
+ .strip{grid-template-columns:1fr 1fr} .strip>div,.strip>div+div{padding:16px 0;border-left:0;border-top:1px solid var(--line)}
+ .strip>div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)} .v{font-size:40px}
+ table{min-width:0} thead{display:none} tr{display:grid;grid-template-columns:repeat(4,auto);gap:4px 14px;padding:14px 0;border-bottom:1px solid var(--line)}
+ td{border:0;padding:0} td.q{grid-column:1/-1;min-width:0;order:-1} td.n,td.d{display:none} .mob{display:inline}
+ td[data-l]::before{content:attr(data-l);display:block;font:10px Courier,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
+}
+.mob{display:none}
+footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;font:13px Courier,monospace;color:var(--m)}
+</style></head><body><main>
+<div class="mast"><span>Arcis · Open Scorecard</span><span>Updated Dec 8, 2026</span></div>
+<h1>Every call, against the market.</h1>
+<p class="lede">Our number, the market's number, and what happened. Losses stay on the page.</p>
+<div class="strip">
+ <div><div class="k">Resolved</div><div class="v">0<span class="m"> / 30</span></div>
+  <div class="bar"><i style="width:0%"></i></div><div class="k2">7 open</div></div>
+ <div><div class="k">Error (Brier, lower is better)</div><div class="v" style="font-size:26px">first outcome pending</div>
+  <div class="k2">Arcis vs market, same contracts</div></div>
+ <div><div class="k">Paper P&amp;L</div><div class="v">$0</div>
+  <div class="k2">from a $10,000 paper bank</div></div>
+ <div><div class="k">At risk now</div><div class="v">$533</div><div class="k2">0.25 Kelly, max 5% per call</div></div>
+</div>
+<div class="layers"><div><div class="k">major markets</div><div class="v">0<span class="m"> resolved · 2 open</span></div><div class="k2">error — Arcis / — market</div></div><div><div class="k">thin markets</div><div class="v">0<span class="m"> resolved · 4 open</span></div><div class="k2">error — Arcis / — market</div></div></div>
+
+<h2>All calls</h2>
+<div class="wrap"><table>
+<thead><tr><th>#</th><th>Called</th><th>Market</th><th>Closes</th><th>Market</th><th>Blind</th><th>Arcis</th><th>Side</th><th>Paper stake</th><th>Outcome</th><th>Error<br>Arcis / mkt</th><th>P&amp;L</th></tr></thead>
+<tbody><tr>
+<td class="n">7</td>
+<td class="d">Dec 8, 2026</td>
+<td class="q"><a href="https://kalshi.com/markets/kxtrumphuangmeet" rel="noopener">Will Jensen Huang meet Trump in person before Jan 1, 2027?</a><div class="missed">All their 2026 meetings came at big scheduled events, and none is on the calendar before Jan 1 while Congress keeps investigating Huang&#x27;s circle.</div><div class="tag">Kalshi · thin · short call<span class="mob"> · called Dec 8, 2026 · closes Jan 1, 2027</span></div></td>
+<td class="d">Jan 1, 2027</td>
+<td class="num" data-l="Market">18.5%</td>
+<td class="num m" data-l="Blind">25%</td>
+<td class="num red" data-l="Arcis">17%</td>
+<td data-l="Side"><b class="red">NO</b></td>
+<td class="num" data-l="Stake">$48 <span class="m">@ 0.840</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">6</td>
+<td class="d">Dec 8, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/china-x-philippines-military-clash-before-2027-20260723214807932" rel="noopener">China x Philippines military clash before 2027?</a><div class="missed">Water cannon on Philippine Coast Guard ships can&#x27;t trigger Yes, because the rules count China&#x27;s coast guard as military but not Manila&#x27;s.</div><div class="tag">Polymarket · thin · short call<span class="mob"> · called Dec 8, 2026 · closes Jan 1, 2027</span></div></td>
+<td class="d">Jan 1, 2027</td>
+<td class="num" data-l="Market">4.9%</td>
+<td class="num m" data-l="Blind">5%</td>
+<td class="num red" data-l="Arcis">4%</td>
+<td data-l="Side"><b class="red">NO</b></td>
+<td class="num" data-l="Stake">$141 <span class="m">@ 0.953</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">5</td>
+<td class="d">Dec 8, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/will-iran-withdraw-from-the-npt-before-2027" rel="noopener">Will Iran withdraw from the NPT before 2027?</a><div class="missed">Bills and speeches don&#x27;t count, only a written Article X notice to the UN does, and Iran has not sent one through ten months of war.</div><div class="tag">Polymarket · thin · short call<span class="mob"> · called Dec 8, 2026 · closes Jan 1, 2027</span></div></td>
+<td class="d">Jan 1, 2027</td>
+<td class="num" data-l="Market">4.2%</td>
+<td class="num m" data-l="Blind">3%</td>
+<td class="num red" data-l="Arcis">3%</td>
+<td data-l="Side"><b class="red">NO</b></td>
+<td class="num" data-l="Stake">$145 <span class="m">@ 0.962</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">4</td>
+<td class="d">Dec 8, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/us-strike-on-cuba-by" rel="noopener">US strike on Cuba by December 31?</a><div class="missed">The Army asked in September for support units ready as soon as late December, and the rules count a CIA drone strike, not just an invasion.</div><div class="tag">Polymarket · major · short call<span class="mob"> · called Dec 8, 2026 · closes Jan 1, 2027</span></div></td>
+<td class="d">Jan 1, 2027</td>
+<td class="num" data-l="Market">4.3%</td>
+<td class="num m" data-l="Blind">5%</td>
+<td class="num red" data-l="Arcis">5%</td>
+<td data-l="Side"><b class="red">YES</b></td>
+<td class="num" data-l="Stake">$49 <span class="m">@ 0.049</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">3</td>
+<td class="d">Dec 8, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963" rel="noopener">Israel x Iran ceasefire continues through December 31?</a><div class="missed">The market prices more risk for Dec 25-31 than for all of early December, yet Trump says Iran decisions wait for the new year and a new Israeli government.</div><div class="tag">Polymarket · major · short call<span class="mob"> · called Dec 8, 2026 · closes Dec 31, 2026</span></div></td>
+<td class="d">Dec 31, 2026</td>
+<td class="num" data-l="Market">83.5%</td>
+<td class="num m" data-l="Blind">85%</td>
+<td class="num red" data-l="Arcis">85%</td>
+<td data-l="Side"><b class="red">YES</b></td>
+<td class="num" data-l="Stake">$50 <span class="m">@ 0.840</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">2</td>
+<td class="d">Dec 7, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by" rel="noopener">Will NVIDIA resume China AI chip shipments by March 31, 2027?</a><div class="tag">Polymarket · thin · investigation<span class="mob"> · called Dec 7, 2026 · closes Apr 1, 2027</span></div></td>
+<td class="d">Apr 1, 2027</td>
+<td class="num" data-l="Market">13.5%</td>
+<td class="num m" data-l="Blind">18%<span class="m">†</span></td>
+<td class="num red" data-l="Arcis">9%</td>
+<td data-l="Side"><b class="red">NO</b></td>
+<td class="num" data-l="Stake">$100</td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
+<td class="n">1</td>
+<td class="d">Dec 6, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by" rel="noopener">Will NVIDIA resume China AI chip shipments by March 31, 2027?</a><div class="tag">Polymarket · — · investigation<span class="mob"> · called Dec 6, 2026 · closes Apr 1, 2027</span></div></td>
+<td class="d">Apr 1, 2027</td>
+<td class="num" data-l="Market">13.5%</td>
+<td class="num m" data-l="Blind">—</td>
+<td class="num red" data-l="Arcis">9%</td>
+<td data-l="Side"><span class="m">pass*</span></td>
+<td class="num" data-l="Stake">—</td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr></tbody></table></div>
+<h2>How this page works</h2>
+<div class="rules">
+<p><b>Nothing is deleted.</b> Every forecast is written once, when we make it. A new view on the same market is a new row; the old one stays. The <a href="https://github.com/arcis-record/arcis-record/commits/main">full edit history</a> shows every change to this page, one update a day.</p>
+<p><b>Market</b> is the mid price on Polymarket or Kalshi when we took the snapshot. <b>Arcis</b> is our probability of Yes. <b>Blind</b> is our number written before we looked at the price; † means we had already seen it.</p>
+<p><b>Side</b> is the contract we take: Yes if we are above the market, No if below. Every call has a side, even a small one. <b>Paper stake</b> is sized with 0.25 Kelly at the price we would pay, capped at 5% of a $10,000 paper bank.</p>
+<p><b>Error</b> is the Brier score: (probability − outcome)², from 0 (perfect) to 1. Lower than the market's means we read it better. We need 30 outcomes before the comparison means much.</p>
+<p>* Row 1 was logged under an older rule with no side and no stake. It still counts in the error score.</p>
+<p class="m">Paper trades for education. Not financial advice. Data: <a href="score.json">score.json</a> · <a href="score.csv">score.csv</a></p>
+</div>
+<footer>Arcis · geopolitics and markets · built from our forecast log, 2026-12-08 15:07 UTC</footer>
+</main></body></html>
