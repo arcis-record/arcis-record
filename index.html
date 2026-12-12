@@ -50,7 +50,7 @@ td.q{min-width:300px} .tag{font-size:11px;color:var(--m);margin-top:4px} .missed
 .mob{display:none}
 footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;font:13px Courier,monospace;color:var(--m)}
 </style></head><body><main>
-<div class="mast"><span>Arcis · Open Scorecard</span><span>Updated Dec 11, 2026</span></div>
+<div class="mast"><span>Arcis · Open Scorecard</span><span>Updated Dec 12, 2026</span></div>
 <h1>Every call, against the market.</h1>
 <p class="lede">Our number, the market's number, and what happened. Losses stay on the page.</p>
 <div class="strip">
@@ -62,12 +62,25 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;font:13
   <div class="k2">from a $10,000 paper bank</div></div>
  <div><div class="k">At risk now</div><div class="v">$533</div><div class="k2">0.25 Kelly, max 5% per call</div></div>
 </div>
-<div class="layers"><div><div class="k">major markets</div><div class="v">0<span class="m"> resolved · 2 open</span></div><div class="k2">error — Arcis / — market</div></div><div><div class="k">thin markets</div><div class="v">0<span class="m"> resolved · 4 open</span></div><div class="k2">error — Arcis / — market</div></div></div>
+<div class="layers"><div><div class="k">major markets</div><div class="v">0<span class="m"> resolved · 3 open</span></div><div class="k2">error — Arcis / — market</div></div><div><div class="k">thin markets</div><div class="v">0<span class="m"> resolved · 4 open</span></div><div class="k2">error — Arcis / — market</div></div></div>
 
 <h2>All calls</h2>
 <div class="wrap"><table>
 <thead><tr><th>#</th><th>Called</th><th>Market</th><th>Closes</th><th>Market</th><th>Blind</th><th>Arcis</th><th>Side</th><th>Paper stake</th><th>Outcome</th><th>Error<br>Arcis / mkt</th><th>P&amp;L</th></tr></thead>
 <tbody><tr>
+<td class="n">8</td>
+<td class="d">Dec 12, 2026</td>
+<td class="q"><a href="https://polymarket.com/event/venezuela-leader-end-of-2026" rel="noopener">Will Nicolás Maduro be the leader of Venezuela end of 2026?</a><div class="missed">Rodríguez runs the country, but the rule reads Venezuela&#x27;s official word first: its Supreme Court still calls Maduro president &#x27;in forced absence&#x27;. The 4% left is the risk of a resolution dispute, and we see a bit more of it.</div><div class="tag">Polymarket · major · investigation<span class="mob"> · called Dec 12, 2026 · closes Jan 1, 2027</span></div></td>
+<td class="d">Jan 1, 2027</td>
+<td class="num" data-l="Market">95.5%</td>
+<td class="num m" data-l="Blind">60%<span class="m">†</span></td>
+<td class="num red" data-l="Arcis">93%</td>
+<td data-l="Side"><b class="red">NO</b></td>
+<td class="num" data-l="Stake">$0 <span class="m">@ 0.045</span></td>
+<td data-l="Outcome"><span class="stamp">open</span></td>
+<td class="num" data-l="Error A / M">—</td>
+<td class="num" data-l="P&amp;L">—</td>
+</tr><tr>
 <td class="n">7</td>
 <td class="d">Dec 8, 2026</td>
 <td class="q"><a href="https://kalshi.com/markets/kxtrumphuangmeet" rel="noopener">Will Jensen Huang meet Trump in person before Jan 1, 2027?</a><div class="missed">All their 2026 meetings came at big scheduled events, and none is on the calendar before Jan 1 while Congress keeps investigating Huang&#x27;s circle.</div><div class="tag">Kalshi · thin · short call<span class="mob"> · called Dec 8, 2026 · closes Jan 1, 2027</span></div></td>
@@ -135,7 +148,7 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;font:13
 </tr><tr>
 <td class="n">2</td>
 <td class="d">Dec 7, 2026</td>
-<td class="q"><a href="https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by" rel="noopener">Will NVIDIA resume China AI chip shipments by March 31, 2027?</a><div class="tag">Polymarket · thin · investigation<span class="mob"> · called Dec 7, 2026 · closes Apr 1, 2027</span></div></td>
+<td class="q"><a href="https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by" rel="noopener">Will NVIDIA resume China AI chip shipments by March 31, 2027?</a><div class="missed">US licenses are approved, yet nothing ships: about 600,000 chips wait in Hong Kong because Beijing is the side keeping the door shut, not Washington.</div><div class="tag">Polymarket · thin · investigation<span class="mob"> · called Dec 7, 2026 · closes Apr 1, 2027</span></div></td>
 <td class="d">Apr 1, 2027</td>
 <td class="num" data-l="Market">13.5%</td>
 <td class="num m" data-l="Blind">18%<span class="m">†</span></td>
@@ -163,10 +176,11 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;font:13
 <div class="rules">
 <p><b>Nothing is deleted.</b> Every forecast is written once, when we make it. A new view on the same market is a new row; the old one stays. The <a href="https://github.com/arcis-record/arcis-record/commits/main">full edit history</a> shows every change to this page, one update a day.</p>
 <p><b>Market</b> is the mid price on Polymarket or Kalshi when we took the snapshot. <b>Arcis</b> is our probability of Yes. <b>Blind</b> is our number written before we looked at the price; † means we had already seen it.</p>
-<p><b>Side</b> is the contract we take: Yes if we are above the market, No if below. Every call has a side, even a small one. <b>Paper stake</b> is sized with 0.25 Kelly at the price we would pay, capped at 5% of a $10,000 paper bank.</p>
-<p><b>Error</b> is the Brier score: (probability − outcome)², from 0 (perfect) to 1. Lower than the market's means we read it better. We need 30 outcomes before the comparison means much.</p>
-<p>* Row 1 was logged under an older rule with no side and no stake. It still counts in the error score.</p>
+<p><b>Side</b> is where we lean: Yes if we are above the market, No if below. We only put a <b>paper stake</b> on it when our edge is at least 5 points after the spread, the price we would actually pay. Otherwise the call is a <b>pass</b>: the number stays on the record, no money on it. Stakes are sized with 0.25 Kelly, capped at 5% of a $10,000 paper bank.</p>
+<p><b>Error</b> is the Brier score: (probability − outcome)², from 0 (perfect) to 1. Lower than the market's means we read it better. A handful of outcomes proves little: with small gaps to the market, telling skill from luck takes hundreds of calls. We'll show it as it grows.</p>
+<p><b>Price move</b>: 0 of 0 calls saw the market move toward our number within 7 days. It's an early signal, long before the market closes.</p>
+<p>* Row 1 is the same call as row 2 under an older rule. Row 2 replaced it, so the outcome counts once. Rows 3–7 were staked before the 5-point rule; under it they would be passes. They stay as logged.</p>
 <p class="m">Paper trades for education. Not financial advice. Data: <a href="score.json">score.json</a> · <a href="score.csv">score.csv</a></p>
 </div>
-<footer>Arcis · geopolitics and markets · built from our forecast log, 2026-12-11 17:00 UTC</footer>
+<footer>Arcis · geopolitics and markets · built from our forecast log, 2026-12-12 17:00 UTC</footer>
 </main></body></html>

@@ -1,10 +1,12 @@
 {
- "updated": "2026-12-11T17:00:08+00:00",
+ "updated": "2026-12-12T17:00:07+00:00",
  "summary": {
   "calls": 7,
   "resolved": 0,
   "open": 7,
   "need": 30,
+  "moved": 0,
+  "moved_toward": 0,
   "error_arcis": null,
   "error_market": null,
   "pnl": 0,
@@ -15,7 +17,7 @@
   "layers": {
    "major": {
     "resolved": 0,
-    "open": 2,
+    "open": 3,
     "error_arcis": null,
     "error_market": null
    },
@@ -56,6 +58,7 @@
    "side": "No",
    "decision": "lean",
    "stake": 100,
+   "unread": "US licenses are approved, yet nothing ships: about 600,000 chips wait in Hong Kong because Beijing is the side keeping the door shut, not Washington.",
    "n": 2,
    "blind": {
     "p": 0.18,
@@ -176,6 +179,29 @@
     "p": 0.25,
     "before_seeing_price": true,
     "at": "2026-12-08T10:07:10+00:00"
+   }
+  },
+  {
+   "made": "2026-12-12T10:40:30+00:00",
+   "kind": "investigation",
+   "layer": "major",
+   "venue": "polymarket",
+   "question": "Will Nicolás Maduro be the leader of Venezuela end of 2026?",
+   "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.9555,
+   "snapshot_at": "2026-12-12T09:59:41+00:00",
+   "our_p": 0.93,
+   "side": "No",
+   "decision": "pass",
+   "stake": 0,
+   "entry": 0.045,
+   "unread": "Rodríguez runs the country, but the rule reads Venezuela's official word first: its Supreme Court still calls Maduro president 'in forced absence'. The 4% left is the risk of a resolution dispute, and we see a bit more of it.",
+   "n": 8,
+   "blind": {
+    "p": 0.6,
+    "before_seeing_price": false,
+    "at": "2026-12-12T09:58:52+00:00"
    }
   }
  ]
