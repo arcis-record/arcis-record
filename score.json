@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-13T17:00:07+00:00",
+ "updated": "2026-12-14T17:00:15+00:00",
  "summary": {
-  "calls": 7,
+  "calls": 9,
   "resolved": 0,
-  "open": 7,
+  "open": 9,
   "need": 30,
-  "moved": 0,
-  "moved_toward": 0,
+  "moved": 2,
+  "moved_toward": 2,
   "error_arcis": null,
   "error_market": null,
   "pnl": 0,
   "bank_start": 10000,
-  "bank_free": 9467,
-  "at_risk": 533,
+  "bank_free": 8544,
+  "at_risk": 1456,
   "kelly": 0.25,
   "layers": {
    "major": {
     "resolved": 0,
-    "open": 3,
+    "open": 4,
     "error_arcis": null,
     "error_market": null
    },
    "thin": {
     "resolved": 0,
-    "open": 4,
+    "open": 5,
     "error_arcis": null,
     "error_market": null
    }
@@ -202,6 +202,52 @@
     "p": 0.6,
     "before_seeing_price": false,
     "at": "2026-12-12T09:58:52+00:00"
+   }
+  },
+  {
+   "made": "2026-12-14T12:33:10+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "Syrian troops enter Yemen by December 31, 2026?",
+   "url": "https://polymarket.com/event/syrian-troops-enter-yemen-by",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.145,
+   "snapshot_at": "2026-12-14T12:09:29+00:00",
+   "our_p": 0.06,
+   "side": "No",
+   "decision": "lean",
+   "stake": 473,
+   "entry": 0.86,
+   "unread": "Reports of Syrians inside Yemen are weeks old and rest on unnamed sources; the rules need entry to be established, and Damascus has denied it.",
+   "n": 9,
+   "blind": {
+    "p": 0.015,
+    "before_seeing_price": true,
+    "at": "2026-12-14T12:06:32+00:00"
+   }
+  },
+  {
+   "made": "2026-12-14T12:33:10+00:00",
+   "kind": "short call",
+   "layer": "major",
+   "venue": "kalshi",
+   "question": "Will Howard Lutnick be out as Secretary of Commerce before 2027?",
+   "url": "https://kalshi.com/markets/kxtrumpadminleave",
+   "deadline": "2027-01-01T14:59:00Z",
+   "market_mid": 0.125,
+   "snapshot_at": "2026-12-14T12:07:15+00:00",
+   "our_p": 0.06,
+   "side": "No",
+   "decision": "lean",
+   "stake": 450,
+   "entry": 0.88,
+   "unread": "The contract needs him to have actually left the job by year-end, not just a scandal or an announcement.",
+   "n": 10,
+   "blind": {
+    "p": 0.03,
+    "before_seeing_price": true,
+    "at": "2026-12-14T12:06:31+00:00"
    }
   }
  ]
