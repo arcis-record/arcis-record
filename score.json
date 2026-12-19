@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T17:00:02+00:00",
+ "updated": "2026-12-19T17:00:07+00:00",
  "summary": {
   "calls": 9,
   "resolved": 0,
   "open": 9,
   "need": 30,
-  "moved": 7,
-  "moved_toward": 7,
+  "moved": 8,
+  "moved_toward": 8,
   "error_arcis": null,
   "error_market": null,
   "pnl": 0,
