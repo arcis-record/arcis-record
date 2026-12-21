@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-20T17:00:10+00:00",
+ "updated": "2026-12-21T17:00:03+00:00",
  "summary": {
-  "calls": 9,
+  "calls": 10,
   "resolved": 0,
-  "open": 9,
+  "open": 10,
   "need": 30,
-  "moved": 8,
-  "moved_toward": 8,
+  "moved": 10,
+  "moved_toward": 10,
   "error_arcis": null,
   "error_market": null,
   "pnl": 0,
   "bank_start": 10000,
-  "bank_free": 8544,
-  "at_risk": 1456,
+  "bank_free": 8487,
+  "at_risk": 1513,
   "kelly": 0.25,
   "layers": {
    "major": {
@@ -23,7 +23,7 @@
    },
    "thin": {
     "resolved": 0,
-    "open": 5,
+    "open": 7,
     "error_arcis": null,
     "error_market": null
    }
@@ -248,6 +248,52 @@
     "p": 0.03,
     "before_seeing_price": true,
     "at": "2026-12-14T12:06:31+00:00"
+   }
+  },
+  {
+   "made": "2026-12-20T20:01:54+00:00",
+   "kind": "investigation",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "Will NVIDIA resume China AI chip shipments by March 31, 2027?",
+   "url": "https://polymarket.com/event/nvidia-resumes-china-ai-chip-shipments-by",
+   "deadline": "2027-04-01T03:59:00Z",
+   "market_mid": 0.18,
+   "snapshot_at": "2026-12-20T19:52:45+00:00",
+   "our_p": 0.12,
+   "side": "No",
+   "decision": "pass",
+   "stake": 0,
+   "entry": 0.85,
+   "unread": "Lutnick counted sales without dating a new shipment. Old Hong Kong stock moving to the mainland is excluded. One fresh shipment to a Hong Kong buyer can count.",
+   "n": 11,
+   "blind": {
+    "p": 0.18,
+    "before_seeing_price": false,
+    "at": "2026-12-07T15:51:44+00:00"
+   }
+  },
+  {
+   "made": "2026-12-21T12:15:49+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "kalshi",
+   "question": "Will any state enact data center moratorium legislation before Jan 1, 2027?",
+   "url": "https://kalshi.com/markets/kxdcmoratoriumlaw",
+   "deadline": "2027-01-01T04:59:00Z",
+   "market_mid": 0.77,
+   "snapshot_at": "2026-12-21T12:06:12+00:00",
+   "our_p": 0.69,
+   "side": "No",
+   "decision": "lean",
+   "stake": 57,
+   "entry": 0.25,
+   "unread": "Hochul vetoed a similar veto-proof bill on Dec 19 after amendment talks failed, yet the market prices her NY data center bill at 77% before Dec 23.",
+   "n": 12,
+   "blind": {
+    "p": 0.03,
+    "before_seeing_price": true,
+    "at": "2026-12-21T12:04:41+00:00"
    }
   }
  ]
