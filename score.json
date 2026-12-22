@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T17:00:03+00:00",
+ "updated": "2026-12-22T17:00:08+00:00",
  "summary": {
-  "calls": 10,
+  "calls": 11,
   "resolved": 0,
-  "open": 10,
+  "open": 11,
   "need": 30,
   "moved": 10,
   "moved_toward": 10,
@@ -23,7 +23,7 @@
    },
    "thin": {
     "resolved": 0,
-    "open": 7,
+    "open": 8,
     "error_arcis": null,
     "error_market": null
    }
@@ -294,6 +294,29 @@
     "p": 0.03,
     "before_seeing_price": true,
     "at": "2026-12-21T12:04:41+00:00"
+   }
+  },
+  {
+   "made": "2026-12-22T05:12:58+00:00",
+   "kind": "investigation",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "US imports Russian diesel by March 31?",
+   "url": "https://polymarket.com/event/us-imports-russian-diesel-by-october-31",
+   "deadline": "2027-04-01T03:59:00Z",
+   "market_mid": 0.085,
+   "snapshot_at": "2026-12-21T22:08:27+00:00",
+   "our_p": 0.05,
+   "side": "No",
+   "decision": "pass",
+   "stake": 0,
+   "entry": 0.92,
+   "unread": "The House bill gave the president a waiver for Russian fuel. The law that passed took it out. The license traders bet on never mentions that law.",
+   "n": 13,
+   "blind": {
+    "p": 0.03,
+    "before_seeing_price": true,
+    "at": "2026-12-21T22:08:16+00:00"
    }
   }
  ]
