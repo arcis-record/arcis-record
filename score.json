@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T17:00:08+00:00",
+ "updated": "2026-12-23T17:00:04+00:00",
  "summary": {
-  "calls": 11,
+  "calls": 13,
   "resolved": 0,
-  "open": 11,
+  "open": 13,
   "need": 30,
   "moved": 10,
   "moved_toward": 10,
@@ -11,19 +11,19 @@
   "error_market": null,
   "pnl": 0,
   "bank_start": 10000,
-  "bank_free": 8487,
-  "at_risk": 1513,
+  "bank_free": 8217,
+  "at_risk": 1783,
   "kelly": 0.25,
   "layers": {
    "major": {
     "resolved": 0,
-    "open": 4,
+    "open": 5,
     "error_arcis": null,
     "error_market": null
    },
    "thin": {
     "resolved": 0,
-    "open": 8,
+    "open": 9,
     "error_arcis": null,
     "error_market": null
    }
@@ -317,6 +317,52 @@
     "p": 0.03,
     "before_seeing_price": true,
     "at": "2026-12-21T22:08:16+00:00"
+   }
+  },
+  {
+   "made": "2026-12-23T13:48:56+00:00",
+   "kind": "short call",
+   "layer": "major",
+   "venue": "kalshi",
+   "question": "Will the rate of CPI inflation be above 3.3% for the year ending in December 2026?",
+   "url": "https://kalshi.com/markets/kxcpiyoy",
+   "deadline": "2027-01-13T13:29:00Z",
+   "market_mid": 0.425,
+   "snapshot_at": "2026-12-23T12:19:21+00:00",
+   "our_p": 0.58,
+   "side": "Yes",
+   "decision": "strong",
+   "stake": 270,
+   "entry": 0.43,
+   "unread": "Gas prices fell sharply, but the US price index can still drop about 0.33% in December and clear the cutoff.",
+   "n": 14,
+   "blind": {
+    "p": 0.72,
+    "before_seeing_price": true,
+    "at": "2026-12-23T12:18:58+00:00"
+   }
+  },
+  {
+   "made": "2026-12-23T13:48:56+00:00",
+   "kind": "short call",
+   "layer": "thin",
+   "venue": "polymarket",
+   "question": "Will Brazil’s Annual Inflation in 2026 be between 5.00% and 5.49%?",
+   "url": "https://polymarket.com/event/brazil-annual-inflation-2026",
+   "deadline": "2027-01-13T04:59:00Z",
+   "market_mid": 0.9125,
+   "snapshot_at": "2026-12-23T12:51:23+00:00",
+   "our_p": 0.9,
+   "side": "No",
+   "decision": "pass",
+   "stake": 0,
+   "entry": 0.095,
+   "unread": "Brazil’s early reading stops on Dec 15, but the survey for the full month has a better track record.",
+   "n": 15,
+   "blind": {
+    "p": 0.82,
+    "before_seeing_price": true,
+    "at": "2026-12-23T12:50:58+00:00"
    }
   }
  ]
